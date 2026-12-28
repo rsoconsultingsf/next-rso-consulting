@@ -92,10 +92,10 @@ const Footer = () => {
         <div className={`${styles["footer__col"]} ${styles.logo}`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/logos/RSO_20th_logo1_gray.svg"
+            src="/images/logos/san-francisco-digital-marketing-agency_gray.svg"
             alt="RSO Logo - San Francisco Digital Marketing Agency"
             width={100}
-            height={70}
+            height={37}
           />
         </div>
         <div className={`${styles["footer__col"]} ${styles.social}`}>
@@ -196,10 +196,10 @@ const Footer = () => {
         <div className={`${styles["footer__col"]} ${styles.logo}`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/logos/RSO_20th_logo1_gray.svg"
+            src="/images/logos/san-francisco-digital-marketing-agency_gray.svg"
             alt="RSO Logo - San Francisco Digital Marketing Agency"
             width={100}
-            height={70}
+            height={37}
           />
         </div>
         <div className={`${styles["footer__col"]} ${styles.copyright}`}>

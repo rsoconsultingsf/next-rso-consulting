@@ -33,7 +33,7 @@ const SideDrawer = (props) => {
               <Link href="/">
                 <Image
                   className={styles["side__drawer__logo"]}
-                  src="/images/logos/RSO_20th_logo1_rgb.svg"
+                  src="/images/logos/san-francisco-digital-marketing-agency_color.svg"
                   alt="RSO Consulting logo"
                   width={200}
                   height={125}
