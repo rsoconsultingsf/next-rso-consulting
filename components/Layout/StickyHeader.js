@@ -87,11 +87,11 @@ const StickyHeader = () => {
             <Link href="/">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/logos/RSO_20th_logo1_rgb.svg"
+                src="/images/logos/san-francisco-digital-marketing-agency_color.svg"
                 alt="RSO Logo - San Francisco Digital Marketing Agency"
                 className="header-logo-link"
                 width={145}
-                height={70}
+                height={54}
               />
             </Link>
             <div className="desktop">
